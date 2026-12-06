@@ -1,0 +1,215 @@
+
+
+   :root {
+    --bg: #14110f;
+    --surface: #1d1916;
+    --surface-2: #27211d;
+    --border: #3a312b;
+    --text: #efe6da;
+    --muted: #b0a396;
+    --accent: #d4a373;
+    --accent-strong: #8b5e3c;
+    --error: #e5645a;
+    --radius: 8px;
+
+    --font-body: "Segoe UI", Tahoma, Verdana, "Helvetica Neue", Arial, sans-serif;
+    --font-title: Georgia, "Times New Roman", Times, serif;
+    --font-mono: Consolas, "Courier New", Menlo, monospace;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+body {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 2rem 1.25rem 3rem;
+
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+h1 {
+    margin: 0 0 1.5rem;
+    font-family: var(--font-title);
+    font-size: 1.9rem;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    text-align: center;
+}
+
+fieldset {
+    margin: 0 0 1.5rem;
+    padding: 1.25rem 1.5rem 1.5rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent-strong);
+    border-radius: var(--radius);
+}
+
+legend {
+    padding: 0 0.5rem;
+    font-family: var(--font-title);
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--accent);
+}
+
+label {
+    display: block;
+    margin: 1rem 0 0.35rem;
+    font-weight: 500;
+    color: var(--text);
+}
+
+input[type="radio"] + label,
+input[type="checkbox"] + label {
+    display: inline;
+    margin: 0;
+    font-weight: 400;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    margin: 0.4rem 0.5rem 0.4rem 0;
+   
+    caret-color: var(--accent-strong);
+}
+
+br {
+    line-height: 0.5;
+}
+
+input,
+select,
+textarea {
+    font: inherit;
+    color: var(--text);
+}
+
+input:not([type="radio"]):not([type="checkbox"]):not([type="range"]):not([type="color"]):not([type="submit"]):not([type="file"]),
+select,
+textarea {
+    display: block;
+    width: 100%;
+    padding: 0.6rem 0.8rem;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    transition: border-color 0.15s ease;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 7rem;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: var(--muted);
+}
+
+input[type="range"] {
+    width: 100%;
+
+}
+
+input[type="color"] {
+    width: 3.5rem;
+    height: 2.4rem;
+    padding: 0.2rem;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    cursor: pointer;
+}
+
+input[type="file"] {
+    max-width: 100%;
+    color: var(--muted);
+}
+
+input[type="file"]::file-selector-button {
+    margin-right: 0.75rem;
+    padding: 0.45rem 0.9rem;
+    font: inherit;
+    color: var(--text);
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    cursor: pointer;
+}
+
+output {
+    display: inline-block;
+    margin-left: 0.5rem;
+    padding: 0.1rem 0.6rem;
+    font-family: var(--font-mono);
+    font-weight: 600;
+    color: var(--accent);
+    background: var(--surface-2);
+    border-radius: 999px;
+}
+
+input[type="date"],
+input[type="time"] {
+    color-adjust: dark;
+}
+
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+}
+
+input:user-invalid,
+select:user-invalid,
+textarea:user-invalid {
+    border-color: var(--error);
+    background: rgba(229, 100, 90, 0.08);
+}
+
+input[type="submit"] {
+    padding: 0.7rem 1.75rem;
+    font: inherit;
+    font-weight: 600;
+    color: #fff;
+    background: var(--accent-strong);
+    border: none;
+    border-radius: var(--radius);
+    cursor: pointer;
+    transition: background 0.15s ease, transform 0.1s ease;
+}
+
+input[type="submit"]:hover {
+    background: #a0714a;
+}
+
+input[type="submit"]:active {
+    transform: translateY(1px);
+}
+
+input[type="submit"]:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+}
+
+@media (min-width: 900px) {
+    body {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0 1.5rem;
+        max-width: 1000px;
+        align-items: start;
+    }
+
+    h1,
+    body > fieldset:last-of-type {
+        grid-column: 1 / -1;
+    }
+}

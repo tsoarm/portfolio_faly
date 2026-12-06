@@ -1,0 +1,123 @@
+
+
+   * {
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #fff;
+  }
+  
+  .page {
+    max-width: 1000px;
+    margin: 20px auto; 
+  }
+  
+  img {
+    max-width: 100%;
+    height: auto;
+    display: block;     
+  }
+  
+  header {
+    background: #f5d5ae;
+    padding: 25px;
+    text-align: center;
+    margin-bottom: 15px;
+  }
+  
+  header h1 {
+    margin: 0;
+  }
+ 
+  .corps {
+    display: flex;       
+    gap: 15px;           
+    align-items: stretch; 
+  }
+  
+  nav {
+    width: 150px;       
+    flex-shrink: 0;      
+    background: #a8dadc;
+    padding: 15px;
+  }
+  
+  nav ul {
+    list-style: none;   
+    margin: 0;
+    padding: 0;
+  }
+  
+  nav li {
+    margin-bottom: 10px;
+  }
+
+  main {
+    flex: 1;
+    min-width: 0;       
+    display: flex;
+    flex-direction: column; 
+    gap: 15px;
+  }
+  
+  section {
+    background: #d3d3d6;
+    padding: 15px;
+  }
+  
+  section h2 {
+    margin-top: 0;
+  }
+  
+  .contenu {
+    display: flex;
+    gap: 15px;
+    align-items: flex-start; 
+  }
+  
+  .contenu-droite {
+    justify-content: flex-end;
+  }
+  
+  article {
+    flex: 1;             
+    background: #7aa7e6;
+    padding: 15px;
+    min-height: 250px;
+  }
+  
+  .colonne-asides {
+    width: 28%;         
+    display: flex;
+    flex-direction: column; 
+    gap: 15px;
+  }
+
+  aside {
+    background: #e88a8a;
+    padding: 12px;
+  }
+  
+  .contenu-droite aside {
+    width: 28%;
+  }
+  
+  article h3,
+  aside h3 {
+    margin-top: 0;
+  }
+  
+  footer {
+    background: #d9d98a;
+    padding: 15px;
+    text-align: center;
+    margin-top: 15px;
+  }
+  
+  footer p {
+    margin: 0;
+  }
+  

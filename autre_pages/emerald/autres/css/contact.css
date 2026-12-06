@@ -1,0 +1,260 @@
+:root {
+  --ivoire: #faf7f2;
+  --perle: #efe9de;
+  --emeraude: #0f4c3a;
+  --emeraude-nuit: #0a2f25;
+  --menthe: #dbe8e1;
+  --or: #b08d57;
+  --encre: #1c1c1c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Jost", "Helvetica Neue", Arial, sans-serif;
+  margin: 0;
+  background: var(--ivoire);
+  color: var(--encre);
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.page {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 0 12px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--emeraude);
+  font-weight: 500;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--or);
+  outline-offset: 3px;
+}
+
+header {
+  background: var(--emeraude-nuit);
+  color: var(--ivoire);
+  padding: 40px 25px;
+  text-align: center;
+  margin-bottom: 15px;
+  border-bottom: 3px solid var(--or);
+}
+
+header h1 {
+  margin: 0;
+  font-size: clamp(2.2rem, 6vw, 3.6rem);
+  font-weight: 500;
+  letter-spacing: 0.12em;
+}
+
+.corps {
+  display: flex;
+  gap: 15px;
+  align-items: stretch;
+}
+
+nav {
+  width: 150px;
+  flex-shrink: 0;
+  background: var(--emeraude);
+  padding: 20px 15px;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  margin-bottom: 14px;
+}
+
+nav a {
+  color: var(--ivoire);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+
+nav a:hover {
+  border-bottom-color: var(--or);
+}
+
+main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+section {
+  background: var(--perle);
+  padding: 20px;
+}
+
+section h2 {
+  margin-top: 0;
+  font-size: 1.9rem;
+  color: var(--emeraude-nuit);
+}
+
+.contenu {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+}
+
+.contenu-droite {
+  justify-content: flex-end;
+}
+
+article {
+  flex: 1;
+  background: #fff;
+  padding: 20px;
+  min-height: 250px;
+  border-top: 3px solid var(--emeraude);
+}
+
+.colonne-asides {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+aside {
+  background: var(--menthe);
+  padding: 16px;
+}
+
+aside p {
+  margin-top: 0;
+}
+
+.contenu-droite aside {
+  width: 34%;
+}
+
+article h3,
+aside h3 {
+  margin-top: 0;
+  font-size: 1.4rem;
+  color: var(--emeraude-nuit);
+}
+
+aside img {
+  mix-blend-mode: multiply;
+  margin: 0 auto;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+label {
+  font-weight: 500;
+  margin-top: 8px;
+  color: var(--emeraude-nuit);
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #c9d8d0;
+  background: var(--ivoire);
+  color: var(--encre);
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--emeraude);
+  background: #fff;
+}
+
+textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+button {
+  align-self: flex-start;
+  margin-top: 14px;
+  padding: 10px 26px;
+  background: var(--emeraude);
+  color: var(--ivoire);
+  border: 1px solid var(--emeraude);
+  font-family: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+button:hover {
+  background: var(--or);
+  border-color: var(--or);
+}
+
+footer {
+  background: var(--emeraude-nuit);
+  color: var(--ivoire);
+  padding: 18px;
+  text-align: center;
+  margin-top: 15px;
+  border-top: 3px solid var(--or);
+}
+
+footer p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 760px) {
+  .corps,
+  .contenu {
+    flex-direction: column;
+  }
+
+  nav {
+    width: 100%;
+  }
+
+  nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+  }
+
+  nav li {
+    margin-bottom: 0;
+  }
+
+  .colonne-asides,
+  .contenu-droite aside {
+    width: 100%;
+  }
+}
