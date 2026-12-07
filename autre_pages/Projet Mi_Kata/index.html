@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Court Kicks – Accueil</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <div class="conteneur">
+      <a class="logo" href="index.html">🏀Mi_Kata basket</a>
+      <nav class="menu">
+        <a href="index.html">📍Accueil</a>
+        <a href="autres_pages/carte.html">🛒La boutique</a>
+        <a href="autres_pages/galerie.html">📷Galerie</a>
+        <a href="autres_pages/contact.html">📞Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="conteneur">
+        <div>
+          <p class="sur-titre">SNEAKERS &amp; BASKETBALL – ANTANANARIVO</p>
+          <h1>Du terrain à la rue, chaussez le jeu.</h1>
+          <p class="intro">Sneakers, chaussures de basket, chaussettes et accessoires, sélectionnés pour le terrain comme pour la ville.</p>
+          <div class="actions">
+            <a class="bouton" href="autres_pages/carte.html">Voir la boutique</a>
+            <a class="bouton bouton-contour" href="#nous-trouver">Nous trouver</a>
+          </div>
+        </div>
+        <div class="photo"><img src="img/redwithbask.jpg" alt="Paire de sneakers rouges à côté d’un ballon de basket devant un mur de briques" style="object-position: 50% 83%"></div>
+      </div>
+    </section>
+
+    <section class="section histoire">
+      <div class="conteneur">
+        <h2>Notre histoire</h2>
+        <p>Depuis 2019, Court Kicks réunit la passion du basket et de la sneaker culture. Chaque paire est choisie avec soin auprès de fournisseurs que nous connaissons par leur nom.</p>
+        <div class="valeurs">
+          <article class="valeur">
+            <h3>Authentique</h3>
+            <p>Des paires 100 % originales, sélectionnées auprès de fournisseurs fiables.</p>
+          </article>
+          <article class="valeur">
+            <h3>Performance</h3>
+            <p>Amorti, maintien et adhérence pensés pour les matchs comme pour l’entraînement.</p>
+          </article>
+          <article class="valeur">
+            <h3>Conseillé</h3>
+            <p>Un essayage en boutique pour trouver la bonne pointure et le bon modèle.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section carte-resume">
+      <div class="conteneur">
+        <h2>La boutique</h2>
+        <p class="note">Prix en ariary (Ar).</p>
+        <table class="tableau">
+          <thead>
+            <tr>
+              <th>Produit</th>
+              <th>Description</th>
+              <th class="prix">Prix</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th><img class="vignette" src="img/greybask.jpg" alt="" style="object-position: 50% 58%" loading="lazy">Sneakers urbaines</th><td>Cuir et mesh, semelle amortie</td><td class="prix">180 000 Ar</td></tr>
+            <tr><th><img class="vignette" src="img/baskred.jpg" alt="" style="object-position: 72% 55%" loading="lazy">Chaussures de basket</th><td>Maintien cheville, grip parquet</td><td class="prix">250 000 Ar</td></tr>
+            <tr><th><img class="vignette" src="img/futbask.jpg" alt="" style="object-position: 50% 55%" loading="lazy">Sneakers édition limitée</th><td>Coloris exclusif, série numérotée</td><td class="prix">350 000 Ar</td></tr>
+            <tr><th><img class="vignette" src="img/whitebask.jpg" alt="" style="object-position: 50% 45%" loading="lazy">Chaussettes de basket</th><td>Lot de 3, renfort talon</td><td class="prix">15 000 Ar</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section galerie-resume">
+      <div class="conteneur">
+        <h2>Galerie</h2>
+        <div class="grille-photos">
+          <div class="photo"><img src="img/baskred.jpg" alt="Paire de chaussures de basket blanches, rouges et bleues exposée sur une étagère" style="object-position: 72% 50%" loading="lazy"></div>
+          <div class="photo"><img src="img/baskgreen.jpg" alt="Chaussure de basket blanche et verte posée au sol devant les casiers" style="object-position: 35% 50%" loading="lazy"></div>
+          <div class="photo"><img src="img/greybask.jpg" alt="Sneakers urbaines grises et blanches sur un terrain extérieur" style="object-position: 50% 65%" loading="lazy"></div>
+          <div class="photo"><img src="img/withbask.jpg" alt="Joueur de basket en train de dribbler sur un terrain extérieur" style="object-position: 50% 60%" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section trouver" id="nous-trouver">
+      <div class="conteneur">
+        <div>
+          <h2>Nous trouver</h2>
+          <p>Rue de l’Indépendance, Antananarivo</p>
+          <p>Téléphone : 038 64 931 13</p>
+          <p>mikata.boutique@gmail.com</p>
+          <h3>Horaires</h3>
+          <ul>
+            <li>Lundi – vendredi : 7h – 19h</li>
+            <li>Samedi : 8h – 20h</li>
+            <li>Dimanche : 8h – 14h</li>
+          </ul>
+        </div>
+        <form class="formulaire" action="#" method="post">
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" name="nom" placeholder="Votre nom">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="vous@exemple.com">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Votre message"></textarea>
+          <button class="bouton" type="submit">Envoyer</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="defilement">
+      <div class="groupe">
+        <p>© 2026 Court Kicks_Mikata</p>
+        <p>Site fictif réalisé pour un projet HTML &amp; CSS</p>
+      </div>
+      <div class="groupe" aria-hidden="true">
+        <p>© 2026 Court Kicks_Mikata</p>
+        <p>Site fictif réalisé pour un projet HTML &amp; CSS</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
